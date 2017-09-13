@@ -1,1 +1,3 @@
-Welcome to the resource-locking wiki!
+http://jodypaul.com/cs/sweprin/deviceProj/api/Device.html
+
+http://jodypaul.com/cs/sweprin/deviceProj/api/FourBitTwoDisclosureDeviceUnlocker.html
